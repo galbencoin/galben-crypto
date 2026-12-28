@@ -12,7 +12,8 @@ This repository is an internal Go module of the Galben node (`galben.org/node/in
 ## Requirements
 
 - Go 1.27.4 or later, as specified in `go.mod`.
-- The related Galben modules in sibling directories, using the shared Go workspace.
+
+No sibling repositories or Go workspace are required to build or test this module in isolation. For joint development, use the shared Go workspace with the related Galben modules in sibling directories.
 
 ## Testing
 
