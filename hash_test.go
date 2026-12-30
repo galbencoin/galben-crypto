@@ -1,3 +1,5 @@
+// Comparison of both functions with fixed SHA3 vectors.
+
 package crypto
 
 import (
